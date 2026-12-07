@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>پیش‌گزارش آزمایش چهارم | شکل‌دهی پالس و فیلتر منطبق</title>
+<meta name="description" content="خلاصه نظری و پاسخ تشریحی پرسش‌های پیش‌گزارش آزمایش شکل‌دهی پالس و فیلتر منطبق">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']]},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<style>
+:root{color-scheme:light;--ink:#172a38;--muted:#526773;--accent:#176678;--border:#d8e4e9;--wash:#edf5f7;--paper:#fff;--bg:#f4f7f9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Vazirmatn,Tahoma,"Segoe UI",Arial,sans-serif;font-size:16px;line-height:2.05}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}main{max-width:970px;margin:32px auto;padding:0 22px 40px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:.86rem;color:var(--muted);margin:0 0 16px}.hero{background:#173d50;color:white;border-radius:16px;padding:32px 38px;border-top:5px solid #53a9b5}.hero .eyebrow{font-size:.87rem;color:#c5e1e9;letter-spacing:.03em;direction:ltr;text-align:right}.hero h1{font-size:clamp(1.45rem,3.8vw,2rem);line-height:1.75;margin:10px 0}.hero p{margin:0;color:#e3eff3;font-size:.95rem}.nav{display:flex;gap:10px 24px;flex-wrap:wrap;padding:16px 4px;font-size:.94rem}.qnav{display:flex;gap:6px 15px;flex-wrap:wrap;padding:10px 16px;border:1px solid var(--border);border-radius:8px;background:var(--wash);font-size:.84rem;margin:14px 0 22px}.content{background:var(--paper);padding:30px 38px;border:1px solid var(--border);border-radius:12px}h2,h3{scroll-margin-top:16px}h2{font-size:1.42rem;border-bottom:2px solid var(--border);color:#144f61;margin:32px 0 18px;padding-bottom:8px}h2:first-child{margin-top:0}h3{font-size:1.15rem;color:#155a6d;margin:32px 0 12px;border-right:3px solid #4594a2;padding-right:12px;line-height:1.8}p{margin:0 0 15px}strong{color:#164d5c}.math{direction:ltr;unicode-bidi:isolate}div.math{overflow-x:auto;text-align:center;padding:8px 0;margin:13px 0;line-height:1.6}mjx-container[display="true"]{margin:.5em 0!important}span.math{display:inline-block}table{border-collapse:collapse;width:100%;font-size:.91rem;min-width:500px;line-height:1.8}th,td{border:1px solid var(--border);padding:10px 12px;vertical-align:top}th{background:#e5f0f3;color:#144f61;font-weight:700}tbody tr:nth-child(even){background:#f7fafb}.table-scroll{overflow:auto;margin:18px 0;border-radius:7px}ol{padding-right:22px}li{margin:8px 0}code{font-size:.86em;direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere}footer{color:var(--muted);text-align:center;font-size:.83rem;margin-top:22px}button{font:inherit;font-size:.85rem;color:var(--accent);background:white;border:1px solid var(--border);border-radius:6px;padding:4px 12px;cursor:pointer}@media(max-width:600px){main{margin:16px auto;padding:0 12px 24px}.hero{padding:21px 20px}.content{padding:20px 16px}.nav{gap:7px 16px}body{font-size:15px}}@media print{body{background:white;font-size:10.5pt;line-height:1.7}main{max-width:none;margin:0;padding:0}.hero{background:white;color:#173d50;border:0;border-bottom:2px solid #173d50;padding:0 0 12px;border-radius:0}.hero p,.hero .eyebrow{color:#526773}.top,.nav,.qnav,footer{display:none}.content{border:0;padding:0}h2,h3{break-after:avoid}table{min-width:0}tr,div.math{break-inside:avoid}a{color:inherit}@page{margin:15mm}}
+</style></head>
+<body><main>
+<div class="top"><a href="index.html#experiments">بازگشت به فهرست آزمایش‌ها</a><button type="button" onclick="window.print()">چاپ / ذخیره PDF</button></div>
+<header class="hero"><div class="eyebrow">SDR LAB / EXPERIMENT 04 / PRE-LAB</div><h1>پیش‌گزارش آزمایش چهارم: شکل‌دهی پالس و فیلتر منطبق</h1><p>آزمایشگاه رادیو نرم‌افزار (SDR) — دانشکده مهندسی برق</p></header>
+<nav class="nav" aria-label="فهرست مطالب"><a href="#summary">تکلیف ۱ — خلاصهٔ یک‌صفحه‌ای</a><a href="#theory">تکلیف ۲ — پرسش‌های نظری</a><a href="#references">منابع</a></nav>
+<article class="content">
+
+<h2 id="summary">تکلیف ۱ — خلاصهٔ یک‌صفحه‌ای</h2>
+<p>در مدولاسیون BPSK هر بیت به یکی از دو نماد <span class="math">\(+1\)</span> و <span class="math">\(-1\)</span> نگاشت می‌شود. ساده‌ترین روش ارسال این نمادها استفاده از پالس مستطیلی به مدت <span class="math">\(T_s\)</span> است. این پالس در حوزهٔ فرکانس طیفی از نوع سینک دارد. دامنهٔ لوب‌های جانبی آن تقریباً با <span class="math">\(1/|f|\)</span> کاهش می‌یابد و اولین لوب جانبی حدود ۱۳ دسی‌بل پایین‌تر از قله است. در نتیجه بخش قابل‌توجهی از طیف خارج از باند اصلی قرار می‌گیرد و ممکن است در کانال‌های مجاور تداخل ایجاد کند. از طرفی، محدود کردن طیف با یک فیلتر پایین‌گذر دلخواه باعث کشیده شدن پالس در زمان و هم‌پوشانی نمادهای متوالی می‌شود. اگر سهم نمادهای مجاور در لحظهٔ تصمیم‌گیری صفر نباشد، تداخل بین نمادها (ISI) به وجود می‌آید. شکل‌دهی پالس با انتخاب مناسب شکل موج، این دو مشکل یعنی مصرف زیاد پهنای باند و ISI را هم‌زمان برطرف می‌کند (در مدل ایده‌آل و در لحظه‌های درست نمونه‌برداری).</p>
+<p>معیار نایکوئیست بیان می‌کند که اگر پاسخ پالسی کل سیستم، شامل فرستنده، کانال و گیرنده، را با <span class="math">\(h(t)\)</span> نشان دهیم و بهرهٔ آن را نرمال کنیم، باید در لحظهٔ مربوط به خود نماد برابر یک و در تمام مضرب‌های غیرصفر دورهٔ نماد برابر صفر باشد:</p>
+<div class="math">$$
+h(nT_s)=\begin{cases}1&amp;n=0\\0&amp;n\ne0\end{cases}
+$$</div>
+<p>بنابراین، هم‌پوشانی پالس‌ها در فاصلهٔ بین نمونه‌ها لزوماً مشکل‌ساز نیست؛ کافی است در لحظهٔ نمونه‌برداری، اثر نمادهای دیگر حذف شود. پالس سینک کمترین پهنای باند نظری را دارد، اما دنباله‌های زمانی آن آهسته میرا می‌شوند و نسبت به خطای زمان‌بندی حساس است. پالس کسینوس بالارفته (RC) با نرم کردن لبهٔ طیف، بین پهنای باند و رفتار زمانی مصالحه ایجاد می‌کند. ضریب رول‌آف <span class="math">\(\alpha\)</span> بین صفر و یک است و پهنای باند اشغالی RF از رابطهٔ <span class="math">\(B_{\mathrm{RF}}=(1+\alpha)R_s\)</span> به دست می‌آید. رول‌آف کوچک‌تر بازده طیفی را افزایش می‌دهد، ولی معمولاً به فیلتر طولانی‌تر و زمان‌بندی دقیق‌تر نیاز دارد. رول‌آف بزرگ‌تر دنباله‌های پالس را در عمل سریع‌تر مهار می‌کند و بازیابی نمادها را در برابر خطای زمان‌بندی مقاوم‌تر می‌سازد.</p>
+<p>در گیرنده علاوه بر حذف ISI، باید اثر نویز نیز کاهش یابد. در کانال بدون اعوجاج و با نویز سفید جمع‌شونده (AWGN)، فیلتر منطبق با پالس دریافتی، نسبت سیگنال به نویز را در لحظهٔ تصمیم بیشینه می‌کند. برای دستیابی هم‌زمان به این ویژگی و معیار نایکوئیست، پاسخ فرکانسی RC بین دو فیلتر ریشهٔ دوم کسینوس بالارفته (RRC) تقسیم می‌شود؛ یکی در فرستنده و دیگری در گیرنده. حاصل ضرب پاسخ فرکانسی دو فیلتر برابر پاسخ RC است. به این ترتیب، فرستنده طیف را محدود می‌کند و گیرنده پس از فیلتر منطبق، در شرایط ایده‌آل نمونه‌های بدون ISI با بهترین SNR ممکن را به دست می‌آورد. در پیاده‌سازی واقعی، طول محدود فیلتر، نویز و خطای هم‌زمانی ممکن است بازشدگی نمودار چشمی را کاهش دهند.</p>
+<h2 id="theory">تکلیف ۲ — پرسش‌های نظری</h2><nav aria-label="پرسش‌های نظری" class="qnav"><a href="#q1">نایکوئیست</a><a href="#q2">پهنای باند</a><a href="#q3">فیلتر منطبق</a><a href="#q4">نمودار چشمی</a><a href="#q5">RC و RRC</a><a href="#q6">تشخیص رول‌آف</a><a href="#q7">انتخاب رول‌آف</a></nav>
+<h3 class="question" id="q1">۱. معیار نایکوئیست برای پالس RC و RRC</h3>
+<p>پاسخ ضربهٔ کسینوس بالارفته، مطابق رابطهٔ (۴) جزوهٔ مبانی نظری، به صورت زیر است:</p>
+<div class="math">$$
+h_{\mathrm{RC}}(t)=\underbrace{\frac{\sin(\pi t/T_s)}{\pi t/T_s}}_{\operatorname{sinc}(t/T_s)}\frac{\cos(\pi\alpha t/T_s)}{1-(2\alpha t/T_s)^2},\qquad 0\leq\alpha\leq1.
+$$</div>
+<p>با قرار دادن <span class="math">\(t=nT_s\)</span> داریم:</p>
+<div class="math">$$
+h_{\mathrm{RC}}(nT_s)=\frac{\sin(\pi n)}{\pi n}\frac{\cos(\pi\alpha n)}{1-4\alpha^2n^2}.
+$$</div>
+<p>برای <span class="math">\(n\in\mathbb{Z}\setminus\{0\}\)</span> و <span class="math">\(2\alpha |n|\ne1\)</span>، صورت کسر اول صفر و مخرج‌ها غیرصفر هستند؛ بنابراین <span class="math">\(h_{\mathrm{RC}}(nT_s)=0\)</span>. در مبدأ نیز با استفاده از حد سینک داریم <span class="math">\(h_{\mathrm{RC}}(0)=1\)</span>.</p>
+<p><strong>حالت حدی:</strong> اگر <span class="math">\(\alpha&gt;0\)</span> و <span class="math">\(t/T_s=\pm1/(2\alpha)\)</span>، کسر دوم به فرم مبهم صفر بر صفر تبدیل می‌شود. با تعریف <span class="math">\(u=t/T_s\)</span> و استفاده از قاعدهٔ لوپیتال:</p>
+<div class="math">$$
+\lim_{u\to\pm1/(2\alpha)}\frac{\cos(\pi\alpha u)}{1-4\alpha^2u^2}=\frac{\pi}{4}.
+$$</div>
+<p>پس مقدار پیوستهٔ پالس در این نقاط برابر است با</p>
+<div class="math">$$
+h_{\mathrm{RC}}\!\left(\pm\frac{T_s}{2\alpha}\right)=\frac{\pi}{4}\operatorname{sinc}\!\left(\frac{1}{2\alpha}\right).
+$$</div>
+<p>اگر این نقطه یکی از مضرب‌های صحیح غیرصفر <span class="math">\(T_s\)</span> باشد، مقدار سینک صفر است؛ بنابراین شرط نایکوئیست همچنان برقرار است. در حالت <span class="math">\(\alpha=0\)</span> نیز پاسخ RC به سینک تبدیل می‌شود و شرط مستقیماً برقرار است. در نتیجه برای تمام <span class="math">\(0\leq\alpha\leq1\)</span> داریم:</p>
+<div class="math">$$
+\boxed{h_{\mathrm{RC}}(nT_s)=\delta[n]}
+$$</div>
+<p>که در آن <span class="math">\(\delta[n]\)</span> دلتای کرونکر است. اگر نمادهای BPSK را با <span class="math">\(a_k\in\{-1,+1\}\)</span> نشان دهیم، خروجی بدون نویز پس از فیلتر گیرنده برابر است با</p>
+<div class="math">$$
+y(t)=\sum_k a_k h_{\mathrm{RC}}(t-kT_s),\qquad y(mT_s)=a_m.
+$$</div>
+<p><strong>چرا RRC به‌تنهایی کافی نیست؟</strong> ریشهٔ دوم در حوزهٔ فرکانس گرفته می‌شود، نه در حوزهٔ زمان:</p>
+<div class="math">$$
+H_{\mathrm{RRC}}(f)=\sqrt{H_{\mathrm{RC}}(f)}.
+$$</div>
+<p>در ناحیهٔ گذار، دو نسخهٔ مجاور پاسخ RC مکمل یکدیگرند. اگر مقادیر نرمال‌شدهٔ آن‌ها <span class="math">\(v\)</span> و <span class="math">\(1-v\)</span> باشند، جمع آن‌ها یک است؛ اما بعد از ریشه‌گیری، <span class="math">\(\sqrt v+\sqrt{1-v}&gt;1\)</span> برای <span class="math">\(0&lt;v&lt;1\)</span>، در حالی که در لبه‌ها جمع برابر یک است. پس جمع نسخه‌های انتقال‌یافتهٔ طیف RRC با فاصلهٔ <span class="math">\(R_s\)</span> ثابت نیست و معیار فرکانسی نایکوئیست را برآورده نمی‌کند. هیچ ضریب بهرهٔ ثابتی نیز این تغییرات را حذف نمی‌کند.</p>
+<p>با عبور از دو فیلتر RRC یکسان (و جبران تأخیر)، در کانال ایده‌آل داریم:</p>
+<div class="math">$$
+H_{\mathrm{TX}}(f)H_{\mathrm{RX}}(f)=H_{\mathrm{RRC}}^2(f)=H_{\mathrm{RC}}(f).
+$$</div>
+<p><strong>نتیجه:</strong> برای <span class="math">\(\alpha&gt;0\)</span>، یک فیلتر RRC عموماً به‌تنهایی پالسی بدون ISI ایجاد نمی‌کند؛ دو فیلتر در کنار هم شرط نایکوئیست را برقرار می‌کنند. استثنای حدی <span class="math">\(\alpha=0\)</span> است که RRC و RC پس از نرمال‌سازی، شکل طیفی مستطیلی و پاسخ زمانی سینک یکسان دارند.</p>
+<h3 class="question" id="q2">۲. محاسبهٔ پهنای باند و بازده طیفی BPSK</h3>
+<p>نرخ نماد داده‌شده و دورهٔ متناظر آن عبارت‌اند از:</p>
+<div class="math">$$
+R_s=100\ \mathrm{kBaud},\qquad T_s=\frac{1}{R_s}=10\ \mu\mathrm{s}.
+$$</div>
+<p>از رابطهٔ (۵) جزوه، پهنای باند یک‌طرفهٔ باند پایه <span class="math">\(B_{\mathrm{bb}}\)</span> و پهنای باند کل اشغالی RF به دست می‌آیند:</p>
+<div class="math">$$
+B_{\mathrm{bb}}=\frac{(1+\alpha)R_s}{2},\qquad B_{\mathrm{RF}}=(1+\alpha)R_s.
+$$</div>
+<p>در BPSK هر نماد حامل یک بیت است؛ با صرف‌نظر از سربار و کدگذاری کانال، <span class="math">\(R_b=R_s=100\ \mathrm{kbit/s}\)</span> است. در نتیجه بازده طیفی برابر است با</p>
+<div class="math">$$
+\eta=\frac{R_b}{B_{\mathrm{RF}}}=\frac{1}{1+\alpha}\quad[\mathrm{bit/s/Hz}].
+$$</div>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th style="text-align:center">ضریب رول‌آف</th>
+<th style="text-align:center">پهنای یک‌طرفهٔ باند پایه (kHz)</th>
+<th style="text-align:center">پهنای اشغالی RF (kHz)</th>
+<th style="text-align:center">بازده طیفی (bit/s/Hz)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">0.20</td>
+<td style="text-align:center">60</td>
+<td style="text-align:center">120</td>
+<td style="text-align:center">0.8333</td>
+</tr>
+<tr>
+<td style="text-align:center">0.35</td>
+<td style="text-align:center">67.5</td>
+<td style="text-align:center">135</td>
+<td style="text-align:center">0.7407</td>
+</tr>
+<tr>
+<td style="text-align:center">0.50</td>
+<td style="text-align:center">75</td>
+<td style="text-align:center">150</td>
+<td style="text-align:center">0.6667</td>
+</tr>
+</tbody>
+</table></div>
+<p>برای نمونه، در حالت <span class="math">\(\alpha=0.35\)</span> داریم <span class="math">\(B_{\mathrm{RF}}=1.35\times100=135\ \mathrm{kHz}\)</span> و <span class="math">\(\eta=100/135\approx0.7407\ \mathrm{bit/s/Hz}\)</span>.</p>
+<p><strong>نتیجه:</strong> در نرخ نماد ثابت، کاهش رول‌آف باعث کاهش پهنای اشغالی و افزایش بازده طیفی می‌شود. منظور از پهنای اشغالی در این محاسبات، گسترهٔ کامل طیف ایده‌آل طبق تعریف جزوه است، نه پهنای باند اندازه‌گیری‌شده با معیار ۹۹ درصد توان.</p>
+<h3 class="question" id="q3">۳. اثبات بهینگی فیلتر منطبق با نامساوی کوشی–شوارز</h3>
+<p>فرض می‌کنیم ورودی گیرنده شامل یک پالس معلوم <span class="math">\(g(t)\)</span> با انرژی متناهی به‌همراه نویز سفید جمع‌شونده با چگالی طیفی توان دوطرفهٔ <span class="math">\(N_0/2\)</span> است:</p>
+<div class="math">$$
+r(t)=g(t)+w(t),\qquad E_g=\int_{-\infty}^{\infty}|g(t)|^2\,dt.
+$$</div>
+<p>اگر پاسخ ضربهٔ یک فیلتر خطی تغییرناپذیر با زمان <span class="math">\(h(t)\)</span> باشد، مؤلفهٔ سیگنال در لحظهٔ نمونه‌برداری <span class="math">\(T_0\)</span> از کانولوشن به دست می‌آید:</p>
+<div class="math">$$
+y_s(T_0)=\int_{-\infty}^{\infty} g(\tau)h(T_0-\tau)\,d\tau.
+$$</div>
+<p>توان متوسط نویز خروجی با استفاده از رابطهٔ پارسوال برابر است با</p>
+<div class="math">$$
+\sigma_n^2=\frac{N_0}{2}\int_{-\infty}^{\infty}|H(f)|^2\,df=\frac{N_0}{2}\int_{-\infty}^{\infty}|h(t)|^2\,dt.
+$$</div>
+<p>در نتیجه SNR در لحظهٔ تصمیم برای هر فیلتر غیرصفر با انرژی متناهی برابر است با</p>
+<div class="math">$$
+\mathrm{SNR}(T_0)=\frac{\left|\int g(\tau)h(T_0-\tau)\,d\tau\right|^2}{\frac{N_0}{2}\int |h(t)|^2\,dt}.
+$$</div>
+<p>طبق نامساوی کوشی–شوارز:</p>
+<div class="math">$$
+\begin{aligned}
+\left|\int g(\tau)h(T_0-\tau)\,d\tau\right|^2
+&amp;\leq \left(\int|g(\tau)|^2\,d\tau\right)\left(\int|h(T_0-\tau)|^2\,d\tau\right)\\
+&amp;=E_g\int|h(t)|^2\,dt.
+\end{aligned}
+$$</div>
+<p>جای‌گذاری در رابطهٔ SNR نتیجه می‌دهد:</p>
+<div class="math">$$
+\mathrm{SNR}(T_0)\leq\frac{E_g\int|h(t)|^2dt}{\frac{N_0}{2}\int|h(t)|^2dt}=\boxed{\frac{2E_g}{N_0}}.
+$$</div>
+<p>تساوی در کوشی–شوارز زمانی برقرار است که دو تابع متناسب باشند، یعنی</p>
+<div class="math">$$
+h(t)=C\,g^*(T_0-t),\qquad C\ne0.
+$$</div>
+<p>علامت ستاره مزدوج مختلط را نشان می‌دهد. برای پالس حقیقی BPSK و با انتخاب <span class="math">\(C=1\)</span>، همان رابطهٔ خواسته‌شده در دستور کار حاصل می‌شود:</p>
+<div class="math">$$
+\boxed{h_{\mathrm{MF}}(t)=g(T_0-t)}.
+$$</div>
+<p>برای اطمینان، با این انتخاب <span class="math">\(y_s(T_0)=E_g\)</span> و <span class="math">\(\sigma_n^2=N_0E_g/2\)</span> است. بنابراین نسبت توان سیگنال به نویز دقیقاً برابر <span class="math">\(E_g^2/(N_0E_g/2)=2E_g/N_0\)</span> خواهد بود.</p>
+<p><strong>نتیجه:</strong> فیلتر منطبق در لحظهٔ مشخص تصمیم‌گیری، در حضور نویز سفید و برای پالس معلوم دریافتی، بیشترین SNR را بین فیلترهای خطی تغییرناپذیر با زمان ایجاد می‌کند. این اثبات برای یک پالس در نویز سفید است؛ حذف سهم سایر نمادها در زنجیرهٔ ارسال داده با شرط نایکوئیست تضمین می‌شود.</p>
+<h3 class="question" id="q4">۴. خواندن نمودار چشمی</h3>
+<p>در این سؤال فاصلهٔ لحظه‌های مورد اشاره <span class="math">\(10\ \mu\mathrm{s}\)</span> است؛ بنابراین <span class="math">\(T_s=10\ \mu\mathrm{s}\)</span> و <span class="math">\(R_s=100\ \mathrm{kBaud}\)</span> است. پس از دو فیلتر RRC، پاسخ پالسی ایده‌آل کل سیستم از نوع RC بوده و شرط نایکوئیست را دارد. با فرض جبران تأخیر، نرمال بودن بهره و نبود نویز:</p>
+<div class="math">$$
+y(t)=\sum_k a_k h_{\mathrm{RC}}(t-kT_s),\qquad a_k\in\{-1,+1\}.
+$$</div>
+<p>در لحظه‌های <span class="math">\(t=0,T_s,2T_s\)</span> فقط سهم نماد متناظر باقی می‌ماند:</p>
+<div class="math">$$
+y(0)=a_0,\qquad y(T_s)=a_1,\qquad y(2T_s)=a_2.
+$$</div>
+<p>به همین علت در زمان‌های ۰، ۱۰ و ۲۰ میکروثانیه فقط دو سطح <span class="math">\(+1\)</span> و <span class="math">\(-1\)</span> مشاهده می‌شوند. در فاصلهٔ میان این لحظه‌ها، پاسخ پالس‌های مجاور الزاماً صفر نیست و با توجه به توالی بیت‌های ارسالی، به شکل سازنده یا مخرب با یکدیگر جمع می‌شوند. مثلاً گذار از <span class="math">\(+1\)</span> به <span class="math">\(-1\)</span> با ماندن در سطح <span class="math">\(+1\)</span> مسیر یکسانی ندارد. اثر نمادهای دورتر نیز می‌تواند مسیرهای بیشتری ایجاد کند. نمودار چشمی حاصل روی هم قرار دادن همین قطعه‌های زمانی است.</p>
+<p><strong>نتیجه:</strong> وجود مسیرهای متعدد بین لحظه‌های تصمیم طبیعی است و به معنای وجود ISI در لحظهٔ نمونه‌برداری صحیح نیست. بازشدگی عمودی چشم حاشیهٔ نویز و بازشدگی افقی آن تحمل خطای زمان‌بندی را نشان می‌دهد؛ در حالت واقعی نویز و طول محدود فیلتر باعث پراکندگی سطح‌ها می‌شوند.</p>
+<h3 class="question" id="q5">۵. مقایسهٔ پهنای باند RC و RRC</h3>
+<p>در مقایسهٔ دو پالس با نرخ نماد و رول‌آف یکسان، پاسخ فرکانسی نرمال‌شدهٔ آن‌ها به صورت زیر مرتبط است:</p>
+<div class="math">$$
+A_{\mathrm{RC}}(f)=\frac{H_{\mathrm{RC}}(f)}{T_s},\qquad A_{\mathrm{RRC}}(f)=\sqrt{A_{\mathrm{RC}}(f)}.
+$$</div>
+<p>هر دو در خارج از بازهٔ <span class="math">\(|f|\leq(1+\alpha)R_s/2\)</span> صفر هستند. پس پهنای باند نظری تا مرز صفر طیف برای هر دو یکسان است:</p>
+<div class="math">$$
+\boxed{B_{\mathrm{RF,RC}}=B_{\mathrm{RF,RRC}}=(1+\alpha)R_s}.
+$$</div>
+<p>با این حال شکل طیف در ناحیهٔ گذار یکسان نیست. چون <span class="math">\(0&lt;A_{\mathrm{RC}}(f)&lt;1\)</span> در این ناحیه، داریم <span class="math">\(A_{\mathrm{RRC}}(f)&gt;A_{\mathrm{RC}}(f)\)</span>. بنابراین طیف دامنهٔ RRC در لبه‌ها بالاتر قرار می‌گیرد. برای مثال، در <span class="math">\(|f|=R_s/2\)</span> و <span class="math">\(\alpha&gt;0\)</span>، دامنهٔ نرمال RC برابر <span class="math">\(1/2\)</span> (حدود <span class="math">\(-6.02\ \mathrm{dB}\)</span>) و دامنهٔ RRC برابر <span class="math">\(1/\sqrt2\)</span> (حدود <span class="math">\(-3.01\ \mathrm{dB}\)</span>) است.</p>
+<p>در نتیجه، اگر پهنای باند را بر اساس افت ۳ دسی‌بل یا درصد مشخصی از توان تعریف کنیم، RRC می‌تواند پهنای باند بیشتری داشته باشد. برای نمونه، پهنای یک‌طرفهٔ ۳ دسی‌بلی RRC برابر <span class="math">\(R_s/2\)</span> و برای RC برابر</p>
+<div class="math">$$
+B_{3\mathrm{dB,RC}}=\frac{(1-\alpha)R_s}{2}+\frac{\alpha R_s}{\pi}\cos^{-1}(\sqrt2-1)
+$$</div>
+<p>است (با فرض افت دقیق نصف توان). در <span class="math">\(\alpha=0.35\)</span> و نرخ نماد <span class="math">\(100\ \mathrm{kBaud}\)</span>، پهنای ۳ دسی‌بلی RRC و RC به‌ترتیب حدود ۵۰ و ۴۵٫۲۴ کیلوهرتز هستند، در حالی که مرز نظری هر دو ۶۷٫۵ کیلوهرتز است.</p>
+<p><strong>نتیجه:</strong> تفاوت شکل طیف برای اندازه‌گیری پهنای باند مؤثر و رعایت ماسک طیفی اهمیت دارد، اما در پهنای اشغالی نظری تعریف‌شده در جزوه تفاوتی وجود ندارد. دلیل اصلی انتخاب RRC در فرستنده و گیرنده، تحقق هم‌زمان فیلتر منطبق و پاسخ نایکوئیست در خروجی گیرنده است، نه تغییر پهنای باند نظری.</p>
+<h3 class="question" id="q6">۶. تشخیص ضریب رول‌آف از روی طیف</h3>
+<p>طیف در باند پایه تا فرکانس <span class="math">\(f_1=32.5\ \mathrm{kHz}\)</span> تخت است و در <span class="math">\(f_2=67.5\ \mathrm{kHz}\)</span> به صفر می‌رسد. برای طیف RC یا RRC ایده‌آل، مرزهای ناحیهٔ گذار عبارت‌اند از</p>
+<div class="math">$$
+f_1=\frac{(1-\alpha)R_s}{2},\qquad f_2=\frac{(1+\alpha)R_s}{2}.
+$$</div>
+<p>با کم کردن و جمع کردن دو رابطه داریم <span class="math">\(f_2-f_1=\alpha R_s\)</span> و <span class="math">\(f_2+f_1=R_s\)</span>. بنابراین:</p>
+<div class="math">$$
+\alpha=\frac{f_2-f_1}{f_2+f_1}=\frac{67.5-32.5}{67.5+32.5}=\frac{35}{100}=\boxed{0.35}.
+$$</div>
+<p>برای کنترل نتیجه، از مرز بالایی نیز داریم <span class="math">\(\alpha=2f_2/R_s-1=1.35-1=0.35\)</span>. همچنین جمع دو مرز مثبت برابر ۱۰۰ کیلوهرتز است که با نرخ نماد داده‌شده سازگار است. پهنای باند دوطرفهٔ سیگنال برابر ۱۳۵ کیلوهرتز است.</p>
+<p><strong>نتیجه:</strong> ضریب رول‌آف سیگنال ۰٫۳۵ یا ۳۵ درصد است. عرض ناحیهٔ گذار در هر سمت طیف برابر ۳۵ کیلوهرتز است.</p>
+<h3 class="question" id="q7">۷. انتخاب بهترین ضریب رول‌آف</h3>
+<p>یک مقدار بهینهٔ ثابت برای همهٔ سیستم‌ها وجود ندارد. انتخاب <span class="math">\(\alpha\)</span> به محدودیت‌های طراحی و مصالحه‌های زیر وابسته است:</p>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>معیار طراحی</th>
+<th>اثر کاهش رول‌آف</th>
+<th>اثر افزایش رول‌آف</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>پهنای باند و بازده طیفی</td>
+<td>باند باریک‌تر و بازده بیشتر</td>
+<td>باند پهن‌تر و بازده کمتر</td>
+</tr>
+<tr>
+<td>حساسیت به خطای زمان‌بندی</td>
+<td>دنباله‌های طولانی‌تر و حساسیت بیشتر</td>
+<td>معمولاً چشم افقی بازتر و تحمل بهتر خطای زمان‌بندی</td>
+</tr>
+<tr>
+<td>طول فیلتر و هزینهٔ پردازش</td>
+<td>برای کیفیت مشابه، ضرایب بیشتر و تأخیر بالاتر</td>
+<td>امکان استفاده از فیلتر کوتاه‌تر</td>
+</tr>
+<tr>
+<td>ISI باقی‌مانده و لوب‌های جانبی در فیلتر محدود</td>
+<td>مهار دنباله‌ها و رسیدن به ماسک طیفی دشوارتر</td>
+<td>معمولاً خطای ناشی از کوتاه‌سازی کمتر</td>
+</tr>
+<tr>
+<td>PAPR و خطی بودن تقویت‌کننده</td>
+<td>هم‌پوشانی بیشتر دنباله‌ها می‌تواند قله‌های بلندتری بسازد</td>
+<td>غالباً قله‌ها کنترل‌پذیرترند؛ مقدار دقیق به توالی نمادها، طول فیلتر و شکل موج وابسته است</td>
+</tr>
+</tbody>
+</table></div>
+<p>معیار PAPR (نسبت قله به میانگین توان) نیز از رابطهٔ زیر به دست می‌آید:</p>
+<div class="math">$$
+\mathrm{PAPR}=\frac{\max_t |x(t)|^2}{\mathbb{E}[|x(t)|^2]}.
+$$</div>
+<p>PAPR بالاتر به حاشیهٔ بیشتری برای تقویت‌کنندهٔ فرستنده نیاز دارد تا قله‌ها وارد ناحیهٔ اشباع نشوند و بازرویی طیفی ایجاد نکنند. از طرف دیگر، محدودیت طیف ممکن است اجازهٔ انتخاب رول‌آف بزرگ را ندهد. در یک مدل ایده‌آل بدون خطای زمان‌بندی و با فیلترهای منطبق، برای انرژی بیت ثابت همهٔ رول‌آف‌ها شرط ISI صفر را برقرار می‌کنند؛ تفاوت اصلی در پهنای باند و محدودیت‌های پیاده‌سازی است.</p>
+<p><strong>نتیجه:</strong> مقدار ۰٫۳۵ می‌تواند یک انتخاب میانی مناسب بین بازده طیفی، بازشدگی چشم و پیچیدگی پیاده‌سازی باشد؛ اما بهترین مقدار نهایی باید با توجه به باند در دسترس، دقت هم‌زمانی، طول فیلتر و محدودیت‌های تقویت‌کننده انتخاب شود.</p>
+<h2 id="references">منابع</h2>
+<ol>
+<li>آزمایشگاه رادیو نرم‌افزار، دانشکدهٔ مهندسی برق، دانشگاه صنعتی شریف، «مبانی نظری: شکل‌دهی پالس و فیلتر منطبق»، آزمایش ۴، روابط (۱) تا (۸)، صفحات ۱ تا ۵؛ فایل <code>theory_04_pulse_shaping.pdf</code>.</li>
+<li>آزمایشگاه رادیو نرم‌افزار، «راهنمای پیش‌ازجلسهٔ آزمایش ۴: شکل‌دهی پالس و فیلتر منطبق»، صفحهٔ ۲؛ فایل <code>prelab_04_pulse_shaping.pdf</code>.</li>
+<li>J. G. Proakis and M. Salehi, <em>Digital Communications</em>, 5th ed., McGraw-Hill, 2008, sections 4.2 and 9.2.</li>
+<li>M. Lichtman, <em>PySDR: A Guide to SDR and DSP using Python</em>, <a href="https://pysdr.org/content/pulse_shaping.html">Pulse Shaping</a>.</li>
+</ol>
+</article>
+<footer>آزمایشگاه رادیو نرم‌افزار (SDR) · آزمایش چهارم</footer>
+</main></body></html>
