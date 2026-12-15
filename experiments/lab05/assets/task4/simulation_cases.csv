@@ -1,0 +1,7 @@
+﻿modulation,alpha,fs_Hz,sps,Rs_baud,differential,delay_samples,theoretical_full_bandwidth_Hz,constellation_image,spectrum_image
+BPSK,0.35,32000,4,8000,off,1,10800.0,bpsk_a035_raw_and_matched.png,bpsk_a035_spectrum.png
+QPSK,0.05,32000,4,8000,off,1,8400.0,qpsk_a005_raw_and_matched.png,qpsk_a005_spectrum.png
+QPSK,0.2,32000,4,8000,off,1,9600.0,qpsk_a020_raw_and_matched.png,qpsk_a020_spectrum.png
+QPSK,0.35,32000,4,8000,off,1,10800.0,qpsk_a035_raw_and_matched.png,qpsk_a035_spectrum.png
+QPSK,0.5,32000,4,8000,off,1,12000.0,qpsk_a050_raw_and_matched.png,qpsk_a050_spectrum.png
+QPSK,1.0,32000,4,8000,off,1,16000.0,qpsk_a100_raw_and_matched.png,qpsk_a100_spectrum.png

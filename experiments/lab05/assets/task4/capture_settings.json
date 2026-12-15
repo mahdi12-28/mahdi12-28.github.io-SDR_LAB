@@ -1,0 +1,47 @@
+{
+  "fs": 32000,
+  "sps": 4,
+  "span": 11,
+  "differential": false,
+  "delay": 1,
+  "rx_taps": "(span+1)*sps+1",
+  "cases": [
+    [
+      "qpsk_a035",
+      "qpsk",
+      0.35
+    ],
+    [
+      "bpsk_a035",
+      "bpsk",
+      0.35
+    ],
+    [
+      "qpsk_a020",
+      "qpsk",
+      0.2
+    ],
+    [
+      "qpsk_a050",
+      "qpsk",
+      0.5
+    ],
+    [
+      "qpsk_a100",
+      "qpsk",
+      1.0
+    ],
+    [
+      "qpsk_a000",
+      "qpsk",
+      0.0
+    ],
+    [
+      "qpsk_a005",
+      "qpsk",
+      0.05
+    ]
+  ],
+  "alpha_zero_status": "invalid: GNU Radio RRC coefficients are NaN",
+  "screenshot_count": 15
+}
